@@ -1,0 +1,6 @@
+{
+  "name": "BEML Production Line Monitoring System",
+  "description": "Offline industrial production monitoring, shortfall reason analysis, downtime tracking, quality control, and Roll Out Plan (PPP/GC-110) dashboard for BEML Mysore Complex SBU Mining-MC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
